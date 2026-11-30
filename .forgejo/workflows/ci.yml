@@ -20,7 +20,7 @@ jobs:
         with:
           go-version: stable
 
-      - uses: j178/prek-action@v3.1.1
+      - uses: j178/prek-action@v3.1.2
         env:
           SKIP: go-get-update
 
