@@ -11,6 +11,6 @@ replace github.com/liminalpurple/mdminify => ../
 
 require (
 	github.com/liminalpurple/mdminify v0.0.0-00010101000000-000000000000
-	github.com/yuin/goldmark/v2 v2.1.17
+	github.com/yuin/goldmark/v2 v2.2.0
 	golang.org/x/net v0.65.0
 )
