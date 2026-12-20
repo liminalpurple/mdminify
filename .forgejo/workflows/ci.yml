@@ -21,8 +21,6 @@ jobs:
           go-version: stable
 
       - uses: j178/prek-action@v3.1.2
-        env:
-          SKIP: go-get-update
 
   # go.mod declares the oldest Go this module supports, which is a promise to
   # anyone importing it. An untested floor breaks silently, so build and test
