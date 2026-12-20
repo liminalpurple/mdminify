@@ -11,7 +11,7 @@ jobs:
   # first. This job also runs the conformance suite, which lives in its own
   # module and is therefore invisible to the root go test.
   prek:
-    name: Hooks (Go stable)
+    name: Test & Lint
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
@@ -26,7 +26,7 @@ jobs:
   # anyone importing it. An untested floor breaks silently, so build and test
   # against exactly that version as well.
   minimum:
-    name: Build (minimum Go)
+    name: Build & Test (Minimum Go)
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
